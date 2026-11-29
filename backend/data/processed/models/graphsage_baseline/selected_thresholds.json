@@ -1,0 +1,20 @@
+{
+  "split": "validation",
+  "fpr_constraint": 0.01,
+  "max_f1_threshold": 0.67,
+  "max_f1_metrics": {
+    "precision": 0.46141106326598214,
+    "recall": 0.6286101083032491,
+    "f1": 0.5321872015281758,
+    "false_positive_rate": 0.0542,
+    "specificity": 0.9458
+  },
+  "fpr_constrained_threshold": 0.84,
+  "fpr_constrained_metrics": {
+    "precision": 0.3123425692695214,
+    "recall": 0.05595667870036101,
+    "f1": 0.09491006505931879,
+    "false_positive_rate": 0.0091,
+    "specificity": 0.9909
+  }
+}

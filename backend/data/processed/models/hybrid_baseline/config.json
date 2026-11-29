@@ -1,0 +1,22 @@
+{
+  "architecture": "Hybrid_MLP_GraphSAGE",
+  "input_features": 65,
+  "mlp_hidden_dim": 128,
+  "graph_hidden_dim": 64,
+  "fusion_input_dim": 128,
+  "num_classes": 2,
+  "dropout": 0.3,
+  "epochs_requested": 35,
+  "best_epoch": 4,
+  "patience": 7,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.0005,
+  "seed": 42,
+  "device": "cuda",
+  "initialized_from": [
+    "mlp_baseline/best_model.pt",
+    "graphsage_baseline/best_model.pt"
+  ],
+  "validation_selection_metric": "PR-AUC",
+  "graph_protocol": "inductive_train_to_eval"
+}

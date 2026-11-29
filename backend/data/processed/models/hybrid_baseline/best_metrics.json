@@ -1,0 +1,9 @@
+{
+  "best_epoch": 4,
+  "best_validation_pr_auc": 0.1611034184399567,
+  "pr_auc": 0.1611034184399567,
+  "roc_auc": 0.7985467358604093,
+  "precision_at_0_5": 0.0,
+  "recall_at_0_5": 0.0,
+  "f1_at_0_5": 0.0
+}
