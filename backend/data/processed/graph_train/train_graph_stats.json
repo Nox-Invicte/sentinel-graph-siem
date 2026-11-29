@@ -1,0 +1,19 @@
+{
+  "graph_type": "approximate_union_knn",
+  "num_nodes": 95434,
+  "num_directed_edges": 1272512,
+  "num_undirected_edges": 636256,
+  "k_neighbors": 10,
+  "feature_count": 65,
+  "class_counts": {
+    "benign": 45000,
+    "attack": 50434
+  },
+  "degree_min": 10,
+  "degree_max": 56,
+  "degree_mean": 13.333948068822432,
+  "degree_median": 12.0,
+  "isolated_nodes": 0,
+  "mean_edge_distance": 0.303170770406723,
+  "median_edge_distance": 0.08487831056118011
+}

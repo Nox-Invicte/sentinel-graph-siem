@@ -1,0 +1,73 @@
+{
+  "graph_type": "mutual_knn",
+  "num_nodes": 12000,
+  "num_directed_edges": 78542,
+  "num_undirected_edges": 39271,
+  "k_neighbors": 10,
+  "feature_count": 65,
+  "degree_min": 0,
+  "degree_max": 10,
+  "degree_mean": 6.545166666666667,
+  "degree_median": 7.0,
+  "isolated_nodes": 644,
+  "connected_components": 1149,
+  "largest_component_size": 372,
+  "largest_component_fraction": 0.031,
+  "label_homophily": 0.9974790557918056,
+  "largest_component_class_counts": {
+    "benign": 372,
+    "attack": 0
+  },
+  "top_10_hubs": [
+    {
+      "node_index": 21,
+      "degree": 10,
+      "label": 1
+    },
+    {
+      "node_index": 23,
+      "degree": 10,
+      "label": 1
+    },
+    {
+      "node_index": 11995,
+      "degree": 10,
+      "label": 1
+    },
+    {
+      "node_index": 18,
+      "degree": 10,
+      "label": 1
+    },
+    {
+      "node_index": 0,
+      "degree": 10,
+      "label": 0
+    },
+    {
+      "node_index": 5222,
+      "degree": 10,
+      "label": 0
+    },
+    {
+      "node_index": 5221,
+      "degree": 10,
+      "label": 0
+    },
+    {
+      "node_index": 5213,
+      "degree": 10,
+      "label": 1
+    },
+    {
+      "node_index": 5212,
+      "degree": 10,
+      "label": 0
+    },
+    {
+      "node_index": 5210,
+      "degree": 10,
+      "label": 0
+    }
+  ]
+}
