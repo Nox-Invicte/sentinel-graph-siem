@@ -1,0 +1,15 @@
+{
+  "split": "val",
+  "num_evaluation_nodes": 32216,
+  "num_training_nodes": 95434,
+  "num_features": 65,
+  "k_neighbors": 10,
+  "num_directed_eval_edges": 322160,
+  "mean_neighbor_distance": 1.5048731565475464,
+  "median_neighbor_distance": 0.5604881048202515,
+  "class_counts": {
+    "benign": 30000,
+    "attack": 2216
+  },
+  "edge_direction": "training_neighbor_to_eval_node"
+}

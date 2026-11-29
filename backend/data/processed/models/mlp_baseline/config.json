@@ -1,0 +1,13 @@
+{
+  "architecture": "MLP",
+  "input_features": 65,
+  "hidden_dim": 128,
+  "num_classes": 2,
+  "dropout": 0.3,
+  "batch_size": 2048,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0005,
+  "seed": 42,
+  "best_validation_pr_auc": 0.6324030449822726,
+  "device": "cuda"
+}

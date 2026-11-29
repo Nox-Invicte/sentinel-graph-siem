@@ -1,0 +1,21 @@
+{
+  "num_nodes": 12000,
+  "num_directed_edges": 161458,
+  "num_undirected_edges": 80729,
+  "k_neighbors": 10,
+  "feature_count": 65,
+  "class_counts": {
+    "0": 6000,
+    "1": 6000
+  },
+  "degree_min": 10,
+  "degree_max": 98,
+  "degree_mean": 13.454833333333333,
+  "degree_median": 13.0,
+  "isolated_nodes": 0,
+  "connected_components": 41,
+  "largest_component_size": 8026,
+  "largest_component_fraction": 0.6688333333333333,
+  "mean_edge_distance": 0.6736149191856384,
+  "median_edge_distance": 0.2549862861633301
+}

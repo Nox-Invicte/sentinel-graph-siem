@@ -1,0 +1,82 @@
+{
+  "nodes": 12000,
+  "undirected_edges": 80729,
+  "label_homophily": 0.9854079698745184,
+  "edge_label_counts": {
+    "benign_benign": 39584,
+    "attack_attack": 39967,
+    "benign_attack": 1178
+  },
+  "class_degree_stats": {
+    "0": {
+      "count": 6000,
+      "mean_degree": 13.391,
+      "median_degree": 13.0,
+      "max_degree": 31
+    },
+    "1": {
+      "count": 6000,
+      "mean_degree": 13.518666666666666,
+      "median_degree": 12.0,
+      "max_degree": 98
+    }
+  },
+  "top_10_hubs": [
+    {
+      "node_index": 374,
+      "degree": 98,
+      "label": 1
+    },
+    {
+      "node_index": 409,
+      "degree": 98,
+      "label": 1
+    },
+    {
+      "node_index": 585,
+      "degree": 97,
+      "label": 1
+    },
+    {
+      "node_index": 1226,
+      "degree": 95,
+      "label": 1
+    },
+    {
+      "node_index": 728,
+      "degree": 95,
+      "label": 1
+    },
+    {
+      "node_index": 1084,
+      "degree": 95,
+      "label": 1
+    },
+    {
+      "node_index": 844,
+      "degree": 95,
+      "label": 1
+    },
+    {
+      "node_index": 1302,
+      "degree": 91,
+      "label": 1
+    },
+    {
+      "node_index": 1310,
+      "degree": 91,
+      "label": 1
+    },
+    {
+      "node_index": 927,
+      "degree": 91,
+      "label": 1
+    }
+  ],
+  "connected_components": 41,
+  "largest_component_size": 8026,
+  "largest_component_class_counts": {
+    "benign": 5321,
+    "attack": 2705
+  }
+}
